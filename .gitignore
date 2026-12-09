@@ -1,0 +1,10 @@
+# Pastas de rascunho que o Jupyter/Colab cria sozinho
+.ipynb_checkpoints/
+# Pastas de cache que o Python cria sozinho
+__pycache__/
+# Imagens (arquivos grandes, ficam no Drive)
+*.png
+*.jpg
+*.jpeg
+# Arquivos de embeddings do NumPy (grandes, ficam no Drive)
+*.npy
